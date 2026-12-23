@@ -32,7 +32,7 @@ Full Stack Developer • Software Developer • Frontend Engineer • UI/UX Desi
 
 <p align="center">
 
-<a href="https://jaygupta.me">
+<a href="https://jaygupta.co.in">
 <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-0E75B6?style=for-the-badge"/>
 </a>
 
