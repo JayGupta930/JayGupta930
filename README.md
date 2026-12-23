@@ -129,7 +129,7 @@ smooth animations, creative sections and modern web experiences.
 
 <p align="center">
 
-<a href="https://jaygupta.me">
+<a href="https://jaygupta.co.in">
 <img src="https://img.shields.io/badge/🌐_Live-Visit-0E75B6?style=for-the-badge"/>
 </a>
 
