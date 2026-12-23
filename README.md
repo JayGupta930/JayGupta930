@@ -256,41 +256,6 @@ ticket generation, QR scanning, check-in, check-out and payments.
 
 <tr>
 
-<!-- STUTI SYSTEMS -->
-
-<td width="50%">
-
-<h3 align="center">🛒 Stuti Systems</h3>
-
-<p align="center">
-  <img
-    src="./assets/stuti-systems.gif"
-    width="100%"
-    alt="Stuti Systems E-commerce"
-  />
-</p>
-
-<p align="center">
-Complete full-stack e-commerce platform with user authentication,
-product management, cart, orders, payments and a dedicated admin portal.
-</p>
-
-<p align="center">
-<b>React • Node.js • MongoDB • Payment Gateway • Admin Portal</b>
-</p>
-
-<p align="center">
-
-<a href="https://stutisystems.com">
-<img src="https://img.shields.io/badge/🌐_Live-Visit-0E75B6?style=for-the-badge"/>
-</a>
-
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
-
-</p>
-
-</td>
-
 
 <!-- MORE PROJECTS -->
 
